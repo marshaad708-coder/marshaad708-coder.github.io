@@ -99,13 +99,13 @@ header.menu-open .mobile-menu{display:flex;animation:menuIn .3s ease}
 .tech-badge .mark{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.02rem;color:#fff;border:1px solid var(--border);background:var(--glass);transition:transform .25s,box-shadow .25s}
 .tech-badge:hover .mark{transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,163,255,.35)}
 .more-tech{color:var(--neon);font-weight:700;font-size:.9rem;padding:10px 4px}
-.portrait-zone{position:relative;display:grid;place-items:center;min-height:480px}
-.ring{position:absolute;width:min(480px,92vw);aspect-ratio:1;border-radius:50%;border:2px solid rgba(0,212,255,.55);box-shadow:0 0 70px rgba(0,163,255,.5),inset 0 0 70px rgba(0,163,255,.28);animation:ringFloat 7s ease-in-out infinite}
+.portrait-zone{position:relative;display:grid;place-items:center;min-height:min(520px,96vw)}
+.ring{position:absolute;width:min(460px,88vw);height:min(460px,88vw);aspect-ratio:1;border-radius:50%;border:2px solid rgba(0,212,255,.55);box-shadow:0 0 70px rgba(0,163,255,.5),inset 0 0 70px rgba(0,163,255,.28);animation:ringFloat 7s ease-in-out infinite}
 .ring::before{content:"";position:absolute;inset:-26px;border-radius:50%;border:1px dashed rgba(0,163,255,.35);animation:spin 46s linear infinite}
 .ring::after{content:"";position:absolute;inset:34px;border-radius:50%;background:radial-gradient(circle,rgba(0,163,255,.28),transparent 68%)}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes ringFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-.portrait{position:relative;z-index:2;width:min(420px,82vw);aspect-ratio:1/1;object-fit:cover;object-position:center;border-radius:50%;border:3px solid rgba(0,212,255,.75);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 70px rgba(0,163,255,.5),0 0 0 10px rgba(0,163,255,.08)}
+.portrait{position:relative;z-index:2;width:min(400px,76vw);height:min(400px,76vw);aspect-ratio:1/1;object-fit:cover;object-position:center;border-radius:50%;border:3px solid rgba(0,212,255,.75);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 70px rgba(0,163,255,.5),0 0 0 10px rgba(0,163,255,.08)}
 .float-chip{position:absolute;z-index:3;padding:10px 16px;border-radius:14px;background:rgba(11,22,43,.85);border:1px solid var(--border);backdrop-filter:blur(10px);font-weight:700;font-size:.86rem;box-shadow:var(--shadow);animation:ringFloat 6s ease-in-out infinite}
 .float-chip small{display:block;color:var(--muted);font-weight:600;font-size:.72rem}
 .chip-a{top:12%;left:2%}.chip-b{bottom:14%;right:0;animation-delay:1.4s}
@@ -307,7 +307,7 @@ footer{border-top:1px solid var(--border);background:rgba(2,8,23,.72);padding:70
   .footer-grid{grid-template-columns:1fr}
   .form-card{padding:26px 20px}
   .feedback-card{padding:40px 24px}
-  .portrait-zone{min-height:400px}
+  .portrait-zone{min-height:min(440px,96vw)}
   .chip-a{left:0}.chip-b{right:0}
   .hero-ctas .btn{flex:1;min-width:200px}
   .search-box{max-width:none}
